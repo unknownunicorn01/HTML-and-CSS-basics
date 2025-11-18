@@ -1,0 +1,111 @@
+<style>
+	.sub{
+		background-color: red;
+		color: white;
+		border: none;
+		height: 35px;
+		width : 125px;
+		cursor: pointer;
+		border-radius: 8px;
+		margin-right: 8px;
+		transition: opacity 0.15s;
+	}
+	.sub:hover{
+		opacity:0.5;
+	}
+	.sub:active{
+		background-color: orange;
+	}
+	.join{
+		background-color: white;
+		color: darkblue;
+		border-color: blue;
+		height: 35px;
+		width : 70px;
+		cursor: pointer;
+		border-style:solid;
+		border-width: 2px;
+		border-radius: 4px;
+		margin-right: 8px;
+		transition: background-color 0.15s,
+		color 0.15s;
+	}
+	.join:hover{
+		background-color: lightblue;
+		color: white;
+	}
+	.join:active{
+		background-color: blue;
+		opacity: 0.6;
+	}
+	.twt{
+		background-color: rgb(2, 158, 255);
+		color: white;
+		border-radius: 20px;
+		width:80px;
+		height: 36px;
+		border: none;
+		transition: 0.15s;
+		transition box-shadow 0.15s;
+			}
+	.twt:hover{
+		box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.7);
+		background-color: lightblue;
+	}
+	.twt:active{
+		background-color: gray;
+	}
+
+</style>
+
+<button class="sub">
+	SUBSCRIBE
+</button>
+
+
+<button class="join">
+	JOIN
+</button>
+
+
+<button class="twt">
+	TWEET
+</button>
+
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+<p1>
+	1.	use ".(Class name):hover" for changing color of buton when courson on it
+</p1>
+<br>
+<p2>
+	2.	use "opacity: [0-1](increase fron 0 to 1)" for how much fade do you want you color of button should be.
+<br>
+	3.	use "color:(any color)" in hover to give color to the text when curson on it.
+</p2>
+<br>
+<br>
+
+<p3>
+	4.	use  ".(class name):active" for changing color of buton when click on it
+<br>
+	5. 	use "transition: (time-gap in seconds)s" for smoth transition when you bring curson on button.
+<br>
+	6. you can use transition in background color and text color like "transition: background-color 0.15s, color 0.15s;"<br> #dont forget to use comma between bg color and color
+<br>
+	7. you can use "box-shadow: (horizontal)px (vertical)px (blur)px (color of shadow)", for displaying shadow to background of button.
+<br>
+	8. we use "rgba(0, 0, 0, 0)" for adjesting visibality of our shadow range[0,1]
+<br>    #if you use in hover you will find shadown whin curson on it.
+<br>
+	9. we can use transition in shadow by useing transition property"transition: box-shadow;
+<br>
+	10. you can use "rgb(no.red , no.blue ,no.green)" to provide any colour to your button.
+<br>    #like used in tweet.
+</p3>
+  
